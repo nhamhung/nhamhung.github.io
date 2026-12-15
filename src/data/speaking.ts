@@ -10,9 +10,9 @@ type SpeakingEntry = {
 export const speaking: SpeakingEntry[] = [
   {
     id: "singapore-university-fair",
-    title: "Twelve years in Singapore",
+    title: "12 năm ở Singapore",
     description:
-      "A university fair talk about my journey from ASEAN scholar to mentor, the Singapore university system, and what studying overseas can open up for students.",
+      "A Vietnamese-language university fair talk about my journey from ASEAN scholar to mentor, university pathways in Singapore, and what studying overseas can open up for students.",
     presentationPath: "speaking/singapore-university-fair/",
   },
   {

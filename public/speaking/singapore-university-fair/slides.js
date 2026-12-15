@@ -1,10 +1,14 @@
 (() => {
+  const presentation = document.querySelector(".presentation");
   const deck = document.querySelector("#deck");
   const slides = [...deck.querySelectorAll(".slide")];
   const controls = document.querySelector(".controls");
   const previous = document.querySelector("#previous");
   const next = document.querySelector("#next");
   const counter = document.querySelector(".counter");
+  const progress = document.querySelector(".progress");
+  const fullscreen = document.querySelector("#fullscreen");
+  const fullscreenLabel = fullscreen.querySelector("span");
 
   function indexFromHash() {
     const index = slides.findIndex((slide) => "#" + slide.id === location.hash);
@@ -15,24 +19,57 @@
 
   function render() {
     slides.forEach((slide, index) => { slide.hidden = index !== active; });
-    deck.classList.toggle("can-advance", active < slides.length - 1);
     const atStart = active === 0;
     const atEnd = active === slides.length - 1;
-    if (atStart && document.activeElement === previous) next.focus({ preventScroll: true });
-    if (atEnd && document.activeElement === next) previous.focus({ preventScroll: true });
+    deck.classList.toggle("can-advance", !atEnd);
     previous.disabled = atStart;
     next.disabled = atEnd;
-    counter.textContent = "Slide " + (active + 1) + " of " + slides.length;
+    counter.textContent = "Trang " + (active + 1) + " / " + slides.length;
+    progress.max = slides.length;
+    progress.value = active + 1;
+  }
+
+  function scrollToTop() {
+    presentation.scrollTop = 0;
+    window.scrollTo(0, 0);
   }
 
   function move(index) {
     if (index < 0 || index >= slides.length || index === active) return;
+    const focused = document.activeElement;
     active = index;
     history.replaceState(null, "", "#" + slides[active].id);
     render();
-    window.scrollTo(0, 0);
+    if (active === 0 && focused === previous) next.focus({ preventScroll: true });
+    if (active === slides.length - 1 && focused === next) previous.focus({ preventScroll: true });
+    scrollToTop();
   }
 
+  const isExpanded = () => document.body.classList.contains("presentation-expanded");
+
+  function syncFullscreen() {
+    const enabled = document.fullscreenElement === presentation || isExpanded();
+    fullscreen.setAttribute("aria-pressed", String(enabled));
+    fullscreenLabel.textContent = enabled ? "Thoát trình chiếu" : "Toàn màn hình";
+  }
+
+  async function toggleFullscreen() {
+    if (isExpanded()) {
+      document.body.classList.remove("presentation-expanded");
+    } else if (document.fullscreenElement === presentation) {
+      await document.exitFullscreen();
+    } else {
+      try {
+        await presentation.requestFullscreen();
+      } catch {
+        document.body.classList.add("presentation-expanded");
+      }
+    }
+    syncFullscreen();
+  }
+
+  fullscreen.addEventListener("click", toggleFullscreen);
+  document.addEventListener("fullscreenchange", syncFullscreen);
   previous.addEventListener("click", () => move(active - 1));
   next.addEventListener("click", () => move(active + 1));
   deck.addEventListener("click", (event) => {
@@ -43,6 +80,16 @@
   document.addEventListener("keydown", (event) => {
     if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     if (event.target.closest?.("input, textarea, select, [contenteditable]")) return;
+    if (event.key.toLowerCase() === "f" && !event.repeat) {
+      event.preventDefault();
+      toggleFullscreen();
+      return;
+    }
+    if (event.key === "Escape" && isExpanded()) {
+      document.body.classList.remove("presentation-expanded");
+      syncFullscreen();
+      return;
+    }
     if (event.key === " " && event.target.closest?.("a, button")) return;
     const destination = {
       ArrowRight: active + 1, PageDown: active + 1, " ": active + 1,
@@ -56,9 +103,10 @@
   window.addEventListener("hashchange", () => {
     active = indexFromHash();
     render();
-    window.scrollTo(0, 0);
+    scrollToTop();
   });
   document.body.classList.add("deck-ready");
   controls.hidden = false;
+  fullscreen.hidden = false;
   render();
 })();

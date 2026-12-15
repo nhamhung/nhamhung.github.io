@@ -1,110 +1,144 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A university fair presentation on Nhâm Quốc Hùng’s journey from ASEAN scholar in Singapore to admissions and academic mentor.">
-  <title>Twelve Years in Singapore | Nhâm Quốc Hùng</title>
+  <meta name="description" content="Nhâm Quốc Hùng chia sẻ 12 năm học tập và làm việc tại Singapore, cùng cách học sinh và phụ huynh chuẩn bị cho hành trình du học.">
+  <meta name="theme-color" content="#0d231f">
+  <title>12 năm ở Singapore | Nhâm Quốc Hùng</title>
   <link rel="stylesheet" href="./slides.css">
   <script src="./slides.js" defer></script>
 </head>
 <body>
+<div class="presentation">
   <header class="toolbar">
-    <a href="../../#speaking">← Speaking</a>
-    <span>Nhâm Quốc Hùng</span>
+    <a class="back-link" href="../../#speaking">← Các bài chia sẻ</a>
+    <span class="speaker">Nhâm Quốc Hùng</span>
+    <button class="fullscreen" id="fullscreen" type="button" aria-pressed="false" aria-keyshortcuts="F" hidden>
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+      <span>Toàn màn hình</span>
+    </button>
   </header>
-  <main id="deck" aria-label="Twelve years in Singapore presentation">
+  <main id="deck" aria-label="Bài trình chiếu 12 năm ở Singapore">
     <section class="slide dark cover" id="slide-1" aria-labelledby="title-1">
       <div class="cover-copy">
-        <p class="eyebrow">University fair</p>
-        <h1 id="title-1">Twelve years<br>in <em>Singapore</em></h1>
-        <p class="subtitle">From ASEAN scholar to admissions and academic mentor.</p>
+        <p class="eyebrow">Chia sẻ tại ngày hội đại học</p>
+        <h1 id="title-1">12 năm ở<br><em>Singapore</em></h1>
+        <p class="lede">Từ học sinh Việt Nam nhận học bổng ASEAN đến người đồng hành cùng các bạn chuẩn bị du học.</p>
+        <div class="metrics">
+          <div><strong>8 năm</strong><span>nhận học bổng ASEAN</span></div>
+          <div><strong>3 suất</strong><span>học bổng toàn phần từ NUS, NTU và SUTD</span></div>
+        </div>
       </div>
-      <figure><img src="./nus.jpg" alt="Hùng’s National University of Singapore group photo"><figcaption>National University of Singapore · Personal archive</figcaption></figure>
+      <figure class="cover-photo"><img src="./nus.jpg" alt="Hùng chụp ảnh cùng bạn bè tại Đại học Quốc gia Singapore" fetchpriority="high"><figcaption>NUS · Ảnh từ hành trình của Hùng</figcaption></figure>
     </section>
+
     <section class="slide" id="slide-2" aria-labelledby="title-2">
-      <p class="eyebrow">My journey</p>
-      <h2 id="title-2">Learning to find my place</h2>
-      <div class="columns school-photos">
-        <figure><img src="./zhonghua.jpg" alt="Zhonghua Secondary School group in yellow shirts"><figcaption><strong>Zhonghua Secondary</strong>Arrived on an ASEAN Scholarship.</figcaption></figure>
-        <figure><img src="./saint-andrews.jpg" alt="Saint Andrew’s Junior College group on a field"><figcaption><strong>Saint Andrew’s Junior College</strong>Student council and six A-level distinctions.</figcaption></figure>
+      <p class="eyebrow">Hành trình của tôi</p>
+      <h2 id="title-2">Từ lớp học đầu tiên đến NUS</h2>
+      <p class="intro">Mỗi chặng cho tôi một cơ hội khác nhau: làm quen với môi trường mới, thử sức với vai trò lãnh đạo, rồi chọn ngành mình muốn theo đuổi.</p>
+      <div class="photo-grid">
+        <figure><img src="./zhonghua.jpg" alt="Tập thể học sinh Zhonghua mặc áo vàng"><figcaption><span class="kicker">Trung học</span><h3>Zhonghua</h3><p>Đến Singapore theo học bổng ASEAN, học cùng bạn bản địa và đạt 7 điểm A ở kỳ thi GCE O-Level.</p></figcaption></figure>
+        <figure><img src="./saint-andrews.jpg" alt="Tập thể học sinh Saint Andrew’s Junior College trên sân trường"><figcaption><span class="kicker">Dự bị đại học</span><h3>Saint Andrew’s</h3><p>Tham gia hội học sinh và đạt 6 điểm A ở kỳ thi GCE A-Level.</p></figcaption></figure>
+        <figure><img src="./nus.jpg" alt="Ảnh tập thể tại Đại học Quốc gia Singapore"><figcaption><span class="kicker">Đại học</span><h3>NUS</h3><p>Chọn Khoa học máy tính sau khi nhận ba suất học bổng toàn phần. Tốt nghiệp bậc cử nhân danh dự, xếp loại Distinction.</p></figcaption></figure>
       </div>
     </section>
-    <section class="slide" id="slide-3" aria-labelledby="title-3">
-      <p class="eyebrow">My journey</p>
-      <h2 id="title-3">Three offers, one decision</h2>
-      <div class="columns story">
-        <div><strong class="display-number">3</strong><p class="lead">Full scholarship offers</p><p>NUS · NTU · SUTD</p><p class="takeaway">I chose Computer Science at NUS.</p></div>
-        <figure><img src="./nus.jpg" alt="National University of Singapore group photograph"></figure>
-      </div>
-    </section>
-    <section class="slide dark" id="slide-4" aria-labelledby="title-4">
-      <p class="eyebrow">My journey</p>
-      <h2 id="title-4">From study to industry</h2>
-      <div class="columns story">
-        <figure><img src="./sea.jpg" alt="Hùng and a colleague at the Sea Limited office"></figure>
-        <div class="roles">
-          <div><h3>Sea Limited</h3><p>Data engineering for large-scale products and group finance.</p></div>
-          <div><h3>Rakuten Asia</h3><p>Software engineering for Rakuten Ichiba’s advertising systems.</p></div>
+
+    <section class="slide dark" id="slide-3" aria-labelledby="title-3">
+      <p class="eyebrow">Đi xa để thấy nhiều lựa chọn hơn</p>
+      <h2 id="title-3">Từ giảng đường đến công việc thật</h2>
+      <div class="split work-layout">
+        <figure class="work-photo"><img src="./sea.jpg" alt="Hùng và đồng nghiệp tại văn phòng Sea Limited"><figcaption>Sea Limited · Ảnh từ hành trình của Hùng</figcaption></figure>
+        <div class="rows">
+          <article><p class="kicker">Ở NUS</p><p>Học về hệ thống dữ liệu và AI. Từ kỳ thực tập ở Sea, tôi nhận được lời mời trở lại làm kỹ sư dữ liệu.</p></article>
+          <article><p class="kicker">Ở Sea và Rakuten</p><p>Làm việc với hệ thống dữ liệu quy mô lớn và nền tảng quảng cáo của Rakuten Ichiba. Kiến thức trên lớp trở thành công cụ để giải quyết vấn đề cho người dùng thật.</p></article>
+          <article><p class="kicker">Sau Singapore</p><p>Tiếp tục học cao học tại UT Austin, rồi trở về Việt Nam làm về dữ liệu và đồng hành cùng học sinh.</p></article>
         </div>
       </div>
     </section>
-    <section class="slide mint" id="slide-5" aria-labelledby="title-5">
-      <p class="eyebrow">Mentorship</p>
-      <h2 id="title-5">A Singapore–Vietnam education</h2>
-      <p class="lead">I understand where Vietnamese students are starting from and can explain the Singapore path from experience.</p>
-      <div class="cards">
-        <article><p class="eyebrow">Vietnam</p><h3>The starting point</h3><p>Where students and families are coming from.</p></article>
-        <article><p class="eyebrow">Singapore</p><h3>The destination</h3><p>What studying and working there can look like.</p></article>
-        <article><p class="eyebrow">Mentorship</p><h3>A plan that fits</h3><p>What a student can do next and why it matters.</p></article>
+
+    <section class="slide mint" id="slide-4" aria-labelledby="title-4">
+      <p class="eyebrow">Cố vấn học thuật và tuyển sinh</p>
+      <h2 id="title-4">Tôi mang gì từ hai nền giáo dục?</h2>
+      <p class="intro">Tôi hiểu điểm xuất phát của học sinh Việt Nam và đã trực tiếp đi qua các bậc học, kỳ tuyển sinh và môi trường làm việc ở Singapore. Hai trải nghiệm đó giúp tôi tư vấn sát với hoàn cảnh của từng em.</p>
+      <div class="split mentor-layout">
+        <div class="feature"><strong>20+</strong><h3>học sinh THPT được đồng hành</h3><p>Trong đó có các em đoạt huy chương Olympic quốc gia môn Vật lý và Tin học. Một số em nhận ba thư mời nhập học trong cùng một mùa tuyển sinh.</p></div>
+        <div class="rows">
+          <article><h3>Chọn hướng đi</h3><p>So sánh ngành, học bổng và cơ hội thực hành theo thế mạnh của học sinh và điều kiện gia đình.</p></article>
+          <article><h3>Xây năng lực</h3><p>Học qua dự án STEM và phân tích dữ liệu. Với SIM–LSE Data Analytics Challenge, học sinh luyện phân tích, diễn giải và trình bày kết quả.</p></article>
+          <article><h3>Chuẩn bị hồ sơ</h3><p>Biến trải nghiệm thật thành bài luận, hồ sơ dự án và câu trả lời phỏng vấn có ví dụ cụ thể.</p></article>
+        </div>
       </div>
     </section>
+
+    <section class="slide" id="slide-5" aria-labelledby="title-5">
+      <p class="eyebrow">Từ tìm hiểu đến ngày nhập học</p>
+      <h2 id="title-5">Thử trước. Chuẩn bị từng bước.</h2>
+      <div class="split guide-layout">
+        <article class="feature camp"><p class="kicker">Trại hè Singapore</p><h3>7 ngày · 10 khách mời</h3><p>Tôi lên chương trình tham quan NUS, NTU, tổ chức lớp học và hoạt động văn hoá. Các cựu sinh viên và học giả chia sẻ cả chuyện học lẫn chuyện đi làm ở Singapore.</p><p class="note">Một cách để các em hình dung mình sẽ sống và học ra sao trước khi quyết định.</p></article>
+        <div class="guide"><h3>La-ban · Cẩm nang du học Singapore</h3><ol>
+          <li><strong>Chọn ngành và trường</strong><span>So sánh chương trình và điều kiện theo diện hồ sơ.</span></li>
+          <li><strong>Lập kế hoạch và dự trù chi phí</strong><span>Theo dõi hạn nộp, checklist, thư giới thiệu, CV và bài luận.</span></li>
+          <li><strong>Luyện phỏng vấn và chuẩn bị nhập học</strong><span>Xem câu hỏi luyện tập, rồi lên danh sách việc cần làm trước khi sang Singapore.</span></li>
+        </ol><a class="source" href="https://la-ban-singapore.nhamhung.workers.dev">Mở La-ban (cần đăng nhập) ↗</a></div>
+      </div>
+    </section>
+
     <section class="slide" id="slide-6" aria-labelledby="title-6">
-      <p class="eyebrow">Mentorship</p>
-      <h2 id="title-6">How I work with students</h2>
-      <div class="cards">
-        <article><h3>Admissions</h3><p>Major selection, scholarships, applications, and interviews.</p></article>
-        <article><h3>Academics</h3><p>Subject preparation, STEM projects, and competitions.</p></article>
-        <article><h3>Orientation</h3><p>A seven-day Singapore camp and La-ban, a guide from major choice to arrival.</p></article>
+      <p class="eyebrow">Bản đồ đại học Singapore</p>
+      <h2 id="title-6">Một điểm đến, nhiều lộ trình</h2>
+      <div class="split pathways">
+        <article class="panel"><p class="kicker">Khối được tài trợ công</p><h3>Đại học tự chủ</h3><div class="school-tags" aria-label="Sáu đại học tự chủ"><span>NUS</span><span>NTU</span><span>SMU</span><span>SUTD</span><span>SIT</span><span>SUSS</span></div><p>Hãy so sánh theo <strong>ngành cụ thể</strong>. Xem môn bắt buộc, cách học qua dự án, cơ hội thực tập và điều kiện dành cho văn bằng THPT của mình.</p><a class="source" href="https://www.moe.gov.sg/-/media/files/post-secondary/post-secondary-school-booklet-2021.pdf#page=12">Tổng quan của Bộ Giáo dục Singapore ↗</a></article>
+        <article class="panel"><p class="kicker">Khối tư thục</p><h3>Chương trình liên kết</h3><p>Một số trường tư thục giảng dạy tại Singapore, còn đại học đối tác ở nước ngoài cấp bằng.</p><p><strong>Hỏi trước khi chọn:</strong> Ai cấp bằng? Khoá học có trong danh mục được phép đào tạo không? Trường có EduTrust không? Bằng này có phù hợp với mục tiêu đi làm hoặc học tiếp của em không?</p><a class="source" href="https://www.tpgateway.gov.sg/docs/default-source/default-document-library/resources/private-education-course-guide.pdf">Cẩm nang chương trình tư thục ↗</a></article>
       </div>
-      <p class="callout"><strong>20+ high school students mentored</strong></p>
     </section>
+
     <section class="slide dark" id="slide-7" aria-labelledby="title-7">
-      <p class="eyebrow">Studying overseas</p>
-      <h2 id="title-7">What gets wider?</h2>
+      <p class="eyebrow">Dành cho phụ huynh</p>
+      <h2 id="title-7">Đọc một thư mời như thế nào?</h2>
+      <p class="intro">Lập hai phương án ngân sách từ đầu: có học bổng và chưa có học bổng. Sau đó, đối chiếu từng khoản với thư mời của trường.</p>
       <div class="cards">
-        <article><h3>Perspective</h3><p>Meet people who think differently and learn to work with them.</p></article>
-        <article><h3>Independence</h3><p>Make your own decisions and learn when to ask for help.</p></article>
-        <article><h3>Possibility</h3><p>See how classroom ideas connect to work and to new career paths.</p></article>
+        <article class="panel"><span class="index">01</span><h3>Chi phí thực tế</h3><p>Tính học phí, chỗ ở, ăn uống, đi lại và một khoản dự phòng. Kiểm tra khoản nào được chi trả và gia đình còn phải chuẩn bị bao nhiêu.</p></article>
+        <article class="panel"><span class="index">02</span><h3>Điều kiện đi kèm</h3><p>Đọc điều kiện duy trì học bổng và nghĩa vụ nếu nhận <em>MOE Tuition Grant</em>. Ví dụ, NUS nêu nghĩa vụ làm việc ba năm cho đơn vị đăng ký tại Singapore đối với sinh viên quốc tế nhận trợ cấp này.</p></article>
+        <article class="panel"><span class="index">03</span><h3>Sẵn sàng nhập học</h3><p>Xác nhận chỗ ở, lịch nhập học, giấy tờ và hướng dẫn Student’s Pass theo trường. Cùng con thống nhất cách giữ liên lạc và tìm hỗ trợ khi cần.</p></article>
+      </div>
+      <div class="source-row"><a class="source" href="https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/asean-undergraduate-scholarship">Điều khoản học bổng và Tuition Grant tại NUS ↗</a><a class="source" href="https://www.ica.gov.sg/information-and-e-services/long-term-visit-and-study/student-s-pass">Hướng dẫn Student’s Pass của ICA ↗</a></div>
+    </section>
+
+    <section class="slide mint" id="slide-8" aria-labelledby="title-8">
+      <p class="eyebrow">Giáo dục đang thay đổi</p>
+      <h2 id="title-8">Chọn nơi mình có thể học sâu</h2>
+      <p class="intro">Ba điều tôi sẽ tìm ở một chương trình đại học nếu nộp hồ sơ hôm nay.</p>
+      <div class="cards trends">
+        <article class="panel"><p class="kicker">AI trong học tập</p><h3>Biết kiểm chứng</h3><p>NUS đưa năng lực AI vào trải nghiệm năm nhất. Hãy hỏi: Em có được luyện cách kiểm tra kết quả AI và giải thích quyết định của mình không?</p><a class="source" href="https://news.nus.edu.sg/fostering-an-ai-fluent-generation-nus-equips-students-to-use-ai-well/">Chương trình AI của NUS ↗</a></article>
+        <article class="panel"><p class="kicker">Học gắn với công việc</p><h3>Biết làm thật</h3><p>Mô hình Work-Study Degree kết hợp học trên lớp với đào tạo tại nơi làm việc. Hãy xem sinh viên được giao việc gì và ai phản hồi cho các em.</p><a class="source" href="https://www.skillsfuture.gov.sg/workstudy/wsdeg">SkillsFuture Work-Study Degree ↗</a></article>
+        <article class="panel"><p class="kicker">Kết nối các lĩnh vực</p><h3>Biết dùng kiến thức</h3><p>Học sâu một chuyên môn rồi thử áp dụng vào lĩnh vực khác. Ví dụ, dùng dữ liệu để tìm hiểu rủi ro ngập lụt hoặc giúp doanh nghiệp ra quyết định tốt hơn.</p></article>
       </div>
     </section>
-    <section class="slide" id="slide-8" aria-labelledby="title-8">
-      <p class="eyebrow">Studying overseas</p>
-      <h2 id="title-8">Singapore’s university pathways</h2>
-      <div class="cards two">
-        <article><p class="eyebrow">Publicly funded</p><h3>Autonomous universities</h3><p>NUS, NTU, SMU, SUTD, SIT, and SUSS. Compare each programme’s curriculum, teaching approach, and applied opportunities.</p><a href="https://www.moe.gov.sg/-/media/files/post-secondary/post-secondary-school-booklet-2021.pdf#page=12">MOE overview</a></article>
-        <article><p class="eyebrow">Private education</p><h3>Partner degree pathways</h3><p>Some private institutions teach degrees awarded by overseas partners. Check who awards the degree, the course listing, and EduTrust status.</p><a href="https://www.tpgateway.gov.sg/resources/information-for-private-education-institutions-(peis)/edutrust-certification-scheme">SkillsFuture Singapore guidance</a></article>
+
+    <section class="slide" id="slide-9" aria-labelledby="title-9">
+      <p class="eyebrow">Sau ngày hội</p>
+      <h2 id="title-9">Biến hứng thú thành kế hoạch</h2>
+      <p class="intro">Dành một buổi trong tuần này để học sinh và phụ huynh cùng trả lời ba câu hỏi.</p>
+      <div class="next-steps">
+        <article><span>01</span><div><h3>Con muốn thử ngành nào?</h3><p>Chọn một ngành và xem vài môn năm nhất. Tìm một dự án nhỏ để thử xem mình có thích cách ngành đó giải quyết vấn đề không.</p></div></article>
+        <article><span>02</span><div><h3>Hai chương trình nào đáng tìm hiểu?</h3><p>Đặt cạnh nhau về môn học, điều kiện tuyển sinh, cơ hội thực hành và tổng chi phí trước hỗ trợ.</p></div></article>
+        <article><span>03</span><div><h3>Việc đầu tiên là gì?</h3><p>Ghi một hạn nộp trên trang chính thức của trường. Sau đó lên lịch làm một việc: hỏi cựu sinh viên, chuẩn bị giấy tờ hoặc đặt lịch luyện phỏng vấn.</p></div></article>
       </div>
-      <p class="callout">Who awards the degree, and what will I actually do in the programme?</p>
+      <div class="source-row"><a class="source" href="https://nus.edu.sg/oam/admissions/international-qualifications">NUS: tuyển sinh theo văn bằng ↗</a><a class="source" href="https://www.ntu.edu.sg/admissions/undergraduate/admissions/general-admission-requirements/international-qualifications/vietnam-high-school-graduation-certificate">NTU: hồ sơ THPT Việt Nam ↗</a></div>
     </section>
-    <section class="slide mint" id="slide-9" aria-labelledby="title-9">
-      <p class="eyebrow">Looking ahead</p>
-      <h2 id="title-9">What I’d look for in a degree</h2>
-      <div class="cards">
-        <article><h3>AI judgment</h3><p>Can I check what an AI tool produces and explain my own reasoning?</p><a href="https://fass.nus.edu.sg/news/2026/09/01/nus-ai-literacy-for-students/">NUS AI literacy initiative</a></article>
-        <article><h3>Learning through work</h3><p>Where will I apply what I learn, and who will give me feedback?</p><a href="https://www.skillsfuture.gov.sg/workstudy/wsdeg">SkillsFuture Work-Study Degree</a></article>
-        <article><h3>Depth across fields</h3><p>What can I learn deeply enough to use in a different field?</p></article>
-      </div>
-    </section>
+
     <section class="slide dark questions" id="slide-10" aria-labelledby="title-10">
-      <div><p class="eyebrow">Discussion</p><h2 id="title-10">Q&amp;A</h2><p class="subtitle">What would you like to ask?</p></div>
-      <ul><li>Choosing a major or university</li><li>Scholarships and preparation</li><li>Life after arriving in Singapore</li></ul>
+      <div><p class="eyebrow">Cùng trò chuyện</p><h2 id="title-10">Hỏi &amp; đáp</h2><p class="lede">Nếu Singapore là một lựa chọn, điều gì còn khiến gia đình mình băn khoăn?</p><div class="source-row"><a class="source" href="../../#about">Hồ sơ của Hùng ↗</a><a class="source" href="https://www.linkedin.com/in/quoc-hung-nham/">LinkedIn ↗</a></div></div>
+      <ul><li><span>Học sinh</span>Em chưa biết mình hợp ngành nào.</li><li><span>Phụ huynh</span>Gia đình cần chuẩn bị tài chính ra sao?</li><li><span>Cùng chia sẻ</span>Điều gì giúp em thích nghi khi xa nhà?</li></ul>
     </section>
   </main>
-  <nav class="controls" aria-label="Slide navigation" hidden>
+  <nav class="controls" aria-label="Điều hướng trang chiếu" hidden>
     <span class="counter" role="status"></span>
-    <button type="button" id="previous">← Back</button>
-    <button type="button" id="next">Next →</button>
+    <progress class="progress" max="10" value="1" aria-label="Tiến độ trình chiếu"></progress>
+    <button type="button" id="previous">← Trước</button>
+    <button type="button" id="next">Tiếp →</button>
   </nav>
+</div>
 </body>
 </html>
