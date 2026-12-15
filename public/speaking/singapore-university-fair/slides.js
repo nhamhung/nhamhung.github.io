@@ -68,6 +68,24 @@
     syncFullscreen();
   }
 
+  for (const switcher of deck.querySelectorAll("[data-switcher]")) {
+    const group = switcher.querySelector(".pills");
+    const choices = [...group.querySelectorAll("[data-choice]")];
+    const panels = choices.map((choice) => document.getElementById(choice.dataset.choice));
+
+    function select(selected) {
+      choices.forEach((choice, index) => {
+        const isSelected = choice === selected;
+        choice.setAttribute("aria-pressed", String(isSelected));
+        panels[index].hidden = !isSelected;
+      });
+    }
+
+    for (const choice of choices) choice.addEventListener("click", () => select(choice));
+    select(choices[0]);
+    group.hidden = false;
+  }
+
   fullscreen.addEventListener("click", toggleFullscreen);
   document.addEventListener("fullscreenchange", syncFullscreen);
   previous.addEventListener("click", () => move(active - 1));
