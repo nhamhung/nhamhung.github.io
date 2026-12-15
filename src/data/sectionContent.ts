@@ -20,6 +20,11 @@ export const sectionContent = {
     description:
       "Within Computer Science, I was fascinated by how Data elegantly connects multiple disciplines and as such, decided to pursue a career revolving entirely around this field.",
   },
+  speaking: {
+    eyebrow: "TALKS & FAIRS",
+    title: "Speaking",
+    description: "Talks and conversations with students about education, studying overseas, and finding their own path.",
+  },
   awards: {
     eyebrow: "ACHIEVEMENT_LOG",
     title: "Awards and Achievements",
