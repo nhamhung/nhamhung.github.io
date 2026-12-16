@@ -3,7 +3,6 @@ export type SectionId =
   | "about"
   | "education"
   | "experience"
-  | "speaking"
   | "awards"
   | "projects"
   | "gallery"

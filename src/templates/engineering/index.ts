@@ -9,7 +9,6 @@ import Journal from "../../components/Journal";
 import JournalPostPage from "../../components/JournalPostPage";
 import Projects from "../../components/Projects";
 import Skills from "../../components/Skills";
-import Speaking from "../../components/Speaking";
 import { portfolioTemplateOptions } from "../options";
 import type { PortfolioTemplate } from "../types";
 import EngineeringShell from "./EngineeringShell";
@@ -19,7 +18,6 @@ export const engineeringChapterLabels = {
   about: "About",
   education: "Education",
   experience: "Experience",
-  speaking: "Speaking",
   awards: "Awards",
   projects: "Projects",
   gallery: "Gallery",
@@ -38,7 +36,6 @@ export const engineeringTemplate = {
     about: About,
     education: Education,
     experience: Experience,
-    speaking: Speaking,
     awards: Awards,
     projects: Projects,
     gallery: Gallery,

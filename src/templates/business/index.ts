@@ -14,14 +14,12 @@ import BusinessJournalPostPage from "./BusinessJournalPostPage";
 import BusinessProjects from "./BusinessProjects";
 import BusinessShell from "./BusinessShell";
 import BusinessSkills from "./BusinessSkills";
-import BusinessSpeaking from "./BusinessSpeaking";
 
 export const businessChapterLabels = {
   home: "Welcome",
   about: "My Story",
   education: "Education",
   experience: "Experience",
-  speaking: "Speaking",
   awards: "Highlights",
   projects: "Projects",
   gallery: "Gallery",
@@ -40,7 +38,6 @@ export const businessTemplate = {
     about: BusinessAbout,
     education: BusinessEducation,
     experience: BusinessExperience,
-    speaking: BusinessSpeaking,
     awards: BusinessAwards,
     projects: BusinessProjects,
     gallery: BusinessGallery,

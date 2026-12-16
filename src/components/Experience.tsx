@@ -12,7 +12,7 @@ function Experience() {
       eyebrow={sectionContent.experience.eyebrow}
       title={sectionContent.experience.title}
       intro={sectionContent.experience.description}
-      nextSectionId="speaking"
+      nextSectionId="awards"
     >
         <VStack align="stretch" gap={8} position="relative" pl={{ base: 0, md: 8 }}>
           <Box
